@@ -1,0 +1,10 @@
+/* Website colours: purple. Light mode under :root, dark mode under .dark. */
+:root {
+  --myst-color-primary: #5b3a8c;
+  --myst-color-link: #5b3a8c;
+}
+
+.dark {
+  --myst-color-primary: #c3a6f0;
+  --myst-color-link: #c3a6f0;
+}
