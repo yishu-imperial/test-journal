@@ -4,4 +4,6 @@
 # - id:       j-2026-example
 #   location: owner/example-paper
 #   site_url: https://journal.example.org/example
-[]
+- id: oak-2026-first-test
+  location: yishu-imperial/test-paper
+  site_url: https://yishu-imperial.github.io/test-paper/
