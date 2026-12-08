@@ -1,6 +1,14 @@
 # Test Journal
 
-Welcome. Rewrite this paragraph: say what the journal publishes, who it is for, and how to submit. This page is yours: oak writes it once, when the journal is created, and never changes it.
+This is a test journal for trying out Oaktree Sapling. It is not accepting real submissions.
+
+## About
+
+A real journal would say here what it publishes and who it is for.
+
+## How to submit
+
+A real journal would explain here how authors prepare a paper repository and open a pull request.
 
 ## Papers
 
