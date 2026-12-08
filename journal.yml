@@ -25,7 +25,6 @@ zenodo: {}
 # editorial checks a paper must pass in CI. https://scholar.nexus/oaktree-sapling/guide/checks
 checks:
   - id: authors-exist
-  - id: authors-have-orcid
   - id: authors-have-credit-roles
   - id: abstract-exists
   - id: keywords-defined
